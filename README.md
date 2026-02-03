@@ -1,18 +1,22 @@
 Assignment Overview
+
 This assignment analyzes the impact of different sampling techniques on machine learning model performance when dealing with a highly imbalanced credit card fraud dataset. The dataset is balanced using multiple sampling strategies, and the resulting performance of various machine learning models is compared using accuracy.
+ 
+ 
  Objective
 Handle class imbalance in a real-world credit card fraud dataset
 Apply five different sampling techniques
 Train five different machine learning models
 Compare model performance using accuracy
 Identify the best sampling technique for each model
+
 Dataset
 Dataset Name: Creditcard_data.csv
 Target Column: Class
 0 → Normal transaction
 1 → Fraudulent transaction
 The dataset is highly imbalanced, which necessitates the use of sampling techniques.
- Sampling Techniques Used
+
 Sampling Method	Description
 Random Under Sampling (RUS)	Reduces majority class samples
 Random Over Sampling (ROS)	Duplicates minority class samples
@@ -26,6 +30,8 @@ Decision Tree	Rule-based non-linear classifier
 Random Forest	Ensemble learning model
 K-Nearest Neighbors (KNN)	Distance-based classifier
 Naive Bayes	Probabilistic classifier
+
+
 Accuracy Comparison Results
 Model ↓ / Sampling →	RUS	ROS	SMOTE	NearMiss	SMOTETomek
 Logistic Regression	69.40	92.24	93.97	42.67	93.97
@@ -40,6 +46,8 @@ Decision Tree	Random Over Sampling	98.71%
 Random Forest	Random Over Sampling	99.14%
 KNN	NearMiss	98.28%
 Naive Bayes	ROS / SMOTE / SMOTETomek	95.26%
+
+
  Observations
 Over-sampling techniques generally outperform under-sampling techniques.
 Random Forest achieves the highest accuracy due to ensemble learning.
